@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PrimeStockFinder Tracker</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="https://primestockfinder.com/?utm_source=chrome-extension" target="_blank" rel="noopener">
+      <img src="icons/icon32.png" alt="" width="20" height="20">
+      <span>PrimeStockFinder</span>
+    </a>
+    <div class="actions">
+      <button id="refreshBtn" class="icon-btn" title="Refresh now" aria-label="Refresh now">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      </button>
+      <button id="settingsBtn" class="icon-btn" title="Settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M19.14 12.94a7.07 7.07 0 0 0 0-1.88l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54A.5.5 0 0 0 13.9 2h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.6.22L2.68 8.84a.5.5 0 0 0 .12.64l2.03 1.58a7.07 7.07 0 0 0 0 1.88l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.3.6.22l2.39-.96c.49.38 1.03.7 1.62.94l.36 2.54c.05.24.25.42.49.42h3.84c.24 0 .44-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section id="rateBar" class="rate" hidden>
+    <span>Enjoying PrimeStockFinder Tracker? A quick rating really helps.</span>
+    <div class="rate-btns">
+      <a id="rateYes" class="btn primary" target="_blank" rel="noopener">★ Rate it</a>
+      <button id="rateLater" class="btn">Later</button>
+      <button id="rateNever" class="btn link">No thanks</button>
+    </div>
+  </section>
+
+  <section id="settings" class="settings" hidden>
+    <h2>Settings</h2>
+    <label class="field">Refresh every
+      <select id="setRefresh">
+        <option value="30">30 min</option>
+        <option value="60">1 hour</option>
+        <option value="120">2 hours</option>
+        <option value="240">4 hours</option>
+      </select>
+    </label>
+    <label class="field check"><input type="checkbox" id="setNotify"> Desktop alerts</label>
+    <label class="field">Alert when a stock moves more than
+      <span><input type="number" id="setMove" min="0" max="50" step="0.5" class="num"> %</span>
+    </label>
+    <div class="field row-btns">
+      <button id="exportBtn" class="btn">Export CSV</button>
+      <label class="btn">Import CSV<input type="file" id="importFile" accept=".csv,text/csv" hidden></label>
+      <button id="clearBtn" class="btn danger">Clear list</button>
+    </div>
+    <p class="muted small">CSV columns: symbol, qty, cost, alert_above, alert_below</p>
+  </section>
+
+  <section class="add">
+    <div class="add-wrap">
+      <input id="addInput" type="text" placeholder="Add stock — e.g. AAPL or BHP.AX" autocomplete="off" spellcheck="false" aria-label="Add stock">
+      <span id="count" class="count"></span>
+      <ul id="suggest" class="suggest" hidden></ul>
+    </div>
+    <div id="addMsg" class="add-msg" role="status"></div>
+  </section>
+
+  <section class="bar">
+    <div class="seg" role="tablist">
+      <button data-filter="all" class="on">All</button>
+      <button data-filter="us">US</button>
+      <button data-filter="asx">ASX</button>
+    </div>
+    <select id="sortSel" aria-label="Sort">
+      <option value="default">My order</option>
+      <option value="change">Top movers</option>
+      <option value="rating">Analyst rating</option>
+      <option value="name">A–Z</option>
+    </select>
+  </section>
+
+  <section id="summary" class="summary"></section>
+
+  <main id="list" class="list"></main>
+
+  <footer class="foot">
+    <div id="status" class="muted small"></div>
+    <div class="small">
+      <a href="https://primestockfinder.com/?utm_source=chrome-extension" target="_blank" rel="noopener">Discover more picks on PrimeStockFinder.com →</a>
+      · <a id="rateLink" target="_blank" rel="noopener">★ Rate us</a>
+    </div>
+    <div class="muted tiny">Data from Yahoo Finance, may be delayed. Ratings are analyst consensus. Not investment advice.</div>
+  </footer>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

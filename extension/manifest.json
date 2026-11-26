@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "PrimeStockFinder Portfolio Tracker",
+  "short_name": "PSF Tracker",
+  "version": "1.0.1",
+  "description": "Track up to 50 US & ASX stocks in a side panel: daily moves, analyst Buy/Sell ratings and 5-day charts. By PrimeStockFinder.com",
+  "homepage_url": "https://primestockfinder.com",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Open PrimeStockFinder Tracker",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["sidePanel", "storage", "alarms", "notifications"],
+  "host_permissions": [
+    "https://query1.finance.yahoo.com/*",
+    "https://query2.finance.yahoo.com/*",
+    "https://fc.yahoo.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://primestockfinder.com/stock/*",
+        "https://primestockfinder.com/asx/*",
+        "https://www.primestockfinder.com/stock/*",
+        "https://www.primestockfinder.com/asx/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

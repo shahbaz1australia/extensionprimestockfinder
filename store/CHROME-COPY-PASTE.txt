@@ -1,0 +1,109 @@
+=====================================================================
+ CHROME WEB STORE - COPY & PASTE SHEET
+ Select the text between the lines, Ctrl+C, then Ctrl+V in the form.
+=====================================================================
+
+
+######## TAB 1: STORE LISTING ########
+
+---- DESCRIPTION (copy everything below until the next line of dashes) ----
+Keep an eye on your watchlist without leaving the page you're on.
+
+PrimeStockFinder Portfolio Tracker opens in Chrome's side panel and shows up to 50 US and ASX (Australian) stocks at a glance:
+
+- Up or down today: price and % change, colour-coded
+- Analyst consensus: Strong Buy / Buy / Hold / Sell
+- 5-day mini chart for every stock
+- Desktop alerts for big daily moves or your own price targets
+- Earnings-soon badge when a company reports within 7 days
+- Optional holdings: enter shares and average cost to see value and profit/loss in USD and AUD
+- Refreshes automatically every hour (adjustable), or on demand
+
+Also included:
+- Search-as-you-type to add US tickers (AAPL, NVDA) or ASX codes (BHP.AX, CBA.AX)
+- Filter by US or ASX; sort by top movers, rating or name
+- Import and export your list as CSV
+- Light and dark mode
+- "Track" button on PrimeStockFinder.com stock pages adds a stock in one click
+- Every stock links to its full research page on PrimeStockFinder.com
+
+Private by design: your list and holdings stay on your computer. No account and no tracking. Market data is fetched directly from Yahoo Finance.
+
+Discover AI-curated stock ideas at https://primestockfinder.com
+
+Disclaimer: Data may be delayed. Analyst ratings are third-party consensus. For information and educational purposes only; this is not investment advice.
+---------------------------------------------------------------------
+
+CATEGORY:   Tools
+LANGUAGE:   English
+
+STORE ICON (128x128):
+D:\AI\stockextension\extension\icons\icon128.png
+
+SCREENSHOT (1280x800):
+D:\AI\stockextension\store\assets\screenshot-1280x800.png
+
+SMALL PROMO TILE (440x280):
+D:\AI\stockextension\store\assets\promo-440x280.png
+
+HOMEPAGE URL:
+https://primestockfinder.com
+
+SUPPORT URL:
+https://primestockfinder.com
+
+(Official URL: leave as "None")
+
+>>> Click SAVE DRAFT
+
+
+######## TAB 2: PRIVACY ########
+
+---- SINGLE PURPOSE DESCRIPTION ----
+Shows a personal watchlist of up to 50 US and ASX (Australian) stocks in the browser side panel, with each stock's daily price change, analyst Buy/Hold/Sell consensus and a 5-day mini chart, refreshed hourly.
+---------------------------------------------------------------------
+
+---- sidePanel JUSTIFICATION ----
+The extension's entire user interface is a side panel that shows the user's stock watchlist next to the page they are browsing. Clicking the toolbar icon opens it.
+---------------------------------------------------------------------
+
+---- storage JUSTIFICATION ----
+Saves the user's watchlist (stock symbols), optional shares/average cost and price-alert levels, display settings, and cached prices locally on the device so the list persists between sessions. Nothing is sent to the developer.
+---------------------------------------------------------------------
+
+---- alarms JUSTIFICATION ----
+Schedules the automatic price refresh (every hour by default, adjustable by the user) while the browser is open.
+---------------------------------------------------------------------
+
+---- notifications JUSTIFICATION ----
+Optional desktop alerts when a tracked stock moves more than a user-set percentage in a day, or crosses a price level the user set. Users can turn alerts off in settings.
+---------------------------------------------------------------------
+
+---- HOST PERMISSION JUSTIFICATION ----
+query1.finance.yahoo.com and query2.finance.yahoo.com: fetch stock prices, 5-day charts, analyst ratings and symbol search results for the user's watchlist. fc.yahoo.com: provides the session cookie Yahoo requires for its quote endpoint. Content script on primestockfinder.com/stock/* and /asx/* (the publisher's own website): adds a "Track" button so users can add that stock to their list; it reads only the page URL.
+---------------------------------------------------------------------
+
+ARE YOU USING REMOTE CODE?   ->  No, I am not using remote code
+
+DATA USAGE  ->  tick NOTHING in the list of data types
+CERTIFICATIONS  ->  tick ALL THREE boxes
+
+PRIVACY POLICY URL:
+https://primestockfinder.com/privacy.html
+
+>>> Click SAVE DRAFT
+
+
+######## TAB 3: DISTRIBUTION ########
+
+Payments:     Free of charge
+Visibility:   Public
+Regions:      All regions
+
+>>> Click SAVE DRAFT
+
+
+######## FINAL ########
+
+Click "SUBMIT FOR REVIEW" (top right).
+If asked "Publish automatically after review?" -> Yes.
