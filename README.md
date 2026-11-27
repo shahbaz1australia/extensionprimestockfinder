@@ -3,7 +3,7 @@
 A side-panel watchlist for up to 50 US and ASX stocks. All data is fetched locally from Yahoo Finance.
 
 - **Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/lnogehicopckifbomlpleihblloekejj
-- **Chrome Web Store:** https://chromewebstore.google.com/detail/eapoinodlkageimljlgcjnbekmegjfce (in review)
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/eapoinodlkageimljlgcjnbekmegjfce
 - **Website:** https://primestockfinder.com
 
 Features: day change ▲▼, analyst consensus (Strong Buy … Sell), 5-day mini chart, hourly auto-refresh, price/move alerts, optional holdings P/L, earnings-soon badge, CSV import/export, "Track" button on primestockfinder.com stock pages, rate-us prompt.
